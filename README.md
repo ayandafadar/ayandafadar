@@ -4,15 +4,15 @@
 <h3>Software Engineer · Full Stack · ML · Cloud</h3>
 
 <p>
-  <a href="https://twitter.com/ayandafadar01" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="32" /></a>
-  <a href="https://linkedin.com/in/ayandafadar" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="32" /></a>
-  <a href="https://instagram.com/ayandafadar" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="32" /></a>
-  <a href="https://wa.me/918617892901" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" width="32" /></a>
-  <a href="https://codeforces.com/profile/ayandafadar" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="32" /></a>
-  <a href="https://leetcode.com/ayandafadar" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="32" /></a>
+<a href="https://codeforces.com/profile/ayandafadar"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="32" /></a>
+<a href="https://linkedin.com/in/ayandafadar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" /></a>
+<a href="https://twitter.com/ayandafadar01"><img src="https://cdn.simpleicons.org/x/ffffff" width="32" /></a>
+<a href="https://instagram.com/ayandafadar"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" /></a>
+<a href="https://wa.me/918617892901"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="32" /></a>
+<a href="https://leetcode.com/ayandafadar"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=ayandafadar&label=Profile%20views&color=0e75b6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=ayandafadar&label=Profile%20views&color=1f6feb&style=flat-square" />
 
 </div>
 
@@ -55,13 +55,20 @@ contact:    <a href="mailto:technoayan55@gmail.com">technoayan55@gmail.com</a>
 
 <br/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
-<img src="https://github-readme-stats-chi-eight-56.vercel.app/api?username=ayandafadar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats-chi-eight-56.vercel.app/api/top-langs/?username=ayandafadar&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</div>
 
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayandafadar&theme=tokyonight&hide_border=true" width="48%" />
+<a href="https://github.com/ayandafadar">
+  <img height="180" src="https://github-readme-stats-chi-eight-56.vercel.app/api?username=ayandafadar&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&count_private=true" alt="GitHub Stats" />
+</a>
+
+<a href="https://github.com/ayandafadar">
+  <img height="180" src="https://github-readme-stats-chi-eight-56.vercel.app/api/top-langs/?username=ayandafadar&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</a>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ayandafadar&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+
 </div>
