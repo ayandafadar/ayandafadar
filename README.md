@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Hi, I'm Ayan</h1>
-<h3>Software Engineer · Full Stack · ML · Cloud</h3>
+<h3>Software Engineer · Full Stack · AI Agents · Cloud</h3>
 
 <p>
 <a href="https://codeforces.com/profile/ayandafadar"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="32" /></a>
@@ -41,7 +41,7 @@ contact:    <a href="mailto:technoayan55@gmail.com">technoayan55@gmail.com</a>
 </tr>
 <tr>
 <td><strong>Frameworks</strong></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,spring,tailwind,tensorflow" /></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,expressjs,spring,tailwind" /></td>
 </tr>
 <tr>
 <td><strong>Backend & Databases</strong></td>
@@ -49,7 +49,7 @@ contact:    <a href="mailto:technoayan55@gmail.com">technoayan55@gmail.com</a>
 </tr>
 <tr>
 <td><strong>Cloud & DevOps</strong></td>
-<td><img src="https://skillicons.dev/icons?i=linux,git,docker,aws,cloudflare" /></td>
+<td><img src="https://skillicons.dev/icons?i=linux,git,docker,kubernetes,aws,cloudflare" /></td>
 </tr>
 </table>
 
